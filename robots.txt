@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tre-rendimiento.com/sitemap.xml

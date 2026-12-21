@@ -1,0 +1,39 @@
+# Redirecciones 301 permanentes para URLs antiguas indexadas en Google
+# (Sin "!" para que todos los archivos reales de la web sigan cargando normal)
+
+/contacto           /#valoracion   301
+/contacto/*         /#valoracion   301
+/contact            /#valoracion   301
+/contact/*          /#valoracion   301
+/valoracion         /#valoracion   301
+/valoracion/*       /#valoracion   301
+
+/planes             /#planes       301
+/planes/*           /#planes       301
+/tarifas            /#planes       301
+/tarifas/*          /#planes       301
+/precios            /#planes       301
+/precios/*          /#planes       301
+
+/servicios          /#disciplinas  301
+/servicios/*        /#disciplinas  301
+/entrenamientos     /#disciplinas  301
+/entrenamientos/*   /#disciplinas  301
+/ciclismo           /#disciplinas  301
+/ciclismo/*         /#disciplinas  301
+/trail              /#disciplinas  301
+/trail/*            /#disciplinas  301
+/hyrox              /#disciplinas  301
+/hyrox/*            /#disciplinas  301
+
+/metodo             /#metodo       301
+/metodo/*           /#metodo       301
+/sobre-mi           /#sobre-mi     301
+/sobre-mi/*         /#sobre-mi     301
+/quien-soy          /#sobre-mi     301
+/quien-soy/*        /#sobre-mi     301
+/acerca-de          /#sobre-mi     301
+/acerca-de/*        /#sobre-mi     301
+
+# Cualquier otra ruta antigua no existente redirige a la portada (301 permanente)
+/*                  /              301
